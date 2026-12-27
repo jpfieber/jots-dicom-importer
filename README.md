@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This plugin is retired and no longer maintained.** I no longer use it, so there will be no further updates, fixes or support. You are welcome to fork it and carry on.
+
 # jots-dicom-importer/README.md
 
 # DICOM Importer
